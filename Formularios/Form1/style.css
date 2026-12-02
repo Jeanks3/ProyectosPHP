@@ -1,69 +1,81 @@
-* {
-    box-sizing: border-box;
+/* Reset basico */
+*{
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
+    color: rgb(28, 29, 29);
+    font-family: 'Caveat', cursive;
 }
 
-body {
-    min-width: 100vh;
+body{
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: yellow;
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url(IMG/images.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
     padding: 20px;
+    
+    
 }
 
-.container {
-    background-color: #ff0f0f;
-    padding: 40px;
-    border-radius: 5px;
-    min-width: 400px;
-    width: 50%;
+.container{
+    background-color: grey;
+    padding: 1rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px black;
+    max-width: 400px;
+    width: 100%;
 }
 
-form {
+form{
     display: flex;
     flex-direction: column;
     gap: 15px;
     justify-content: center;
-
-    h2 {
-        font-size: 2rem;
-        color: aqua;
-        text-align: center;
-    }     
+    align-items: center;
 }
-.campo {
+
+form h2{
+    font-size: 1.5rem;
+    color: rgb(254, 255, 255);
+    text-align: center;
+}
+
+.campo{
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    gap: 10px;
+    gap: 6px;
 }
 
-input {
+input{
     width: 80%;
-    padding: 0.3rem;
-}   
+    height: 80%;
+    padding: 0.5rem;
+}
 
-label {
-    font-size: 1.5rem;
+label{
+    font-size: 1rem;
     font-weight: 600;
 }
 
-button {
-    background-color: blue;
-    border: 0;
-    border-radius: 10px;
+button{
+    padding: 10px;
+    border-radius: 8px;
+    background-color: rgb(44, 122, 240);
+    border: none;
     cursor: pointer;
-    font-weight: 400;
+    font-weight: 800;
     width: 100%;
-    font-size: 20px;
-    transition: background-color 0.2s;
-    
-    button:hover {
-        background-color:aqua
-    }
+    color: rgb(17, 17, 17);
+    transition: backgorund-color 0.2s;
 }
 
-
-
+button:hover{
+    background-color: rgb(119, 173, 243);
+}
